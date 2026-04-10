@@ -1,0 +1,32 @@
+/* body styles whole page */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* those 4 things make everything in the center */
+  height: 100vh;
+  margin: 0;
+  background-color: #1a1a1a;
+  color: white;
+  font-family: sans-serif;
+}
+
+/* # tells you to find the element with that id */
+#cookieButton {
+  font-size: 80px;
+  background-color:darkgrey;
+  border: 3px solid snow;
+  cursor: pointer;
+  border-radius: 10%;
+  
+  /* add transition to the transforms */
+  transition: transform 0.1s;
+
+}
+
+/* another thing for when the element hovers */
+#cookieButton:hover {
+  /* transform it*/
+  transform: scale(1.2)
+}
